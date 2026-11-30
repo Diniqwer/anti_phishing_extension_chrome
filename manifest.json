@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Detector Anti-Phishing",
+  "version": "1.0",
+  "description": "Analiza el correo abierto en busca de enlaces sospechosos, urgencia falsa y suplantación.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Analizar correo actual"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

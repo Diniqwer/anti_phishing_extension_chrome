@@ -1,0 +1,40 @@
+Cómo instalar y probar en Google Chrome
+Crea una carpeta llamada anti-phishing-extension y guarda dentro los archivos manifest.json, popup.html, popup.js y content.js.
+
+Abre Google Chrome y ve a chrome://extensions/.
+
+Activa el Modo de desarrollador en la esquina superior derecha.
+
+Haz clic en Cargar descomprimida.
+
+Selecciona la carpeta anti-phishing-extension.
+
+Abre un correo en Gmail u Outlook, haz clic en el ícono de la extensión en la barra de herramientas y presiona Analizar correo abierto.
+
+Qué revisa la extensión
+Palabras de urgencia o presión: Detecta frases como "cuenta suspendida", "verifica tu cuenta" o "actividad inusual".
+
+Enlaces sospechosos: Identifica direcciones IP directas, acortadores de URL (bit.ly, tinyurl.com, etc.), conexiones HTTP sin cifrado y enlaces cuyo texto visible no coincide con el dominio real.
+
+Solicitud de datos sensibles: Marca correos que piden contraseñas, PIN, tarjetas de crédito o datos financieros.
+
+Instructions in English
+How to Install and Test in Google Chrome
+Create a folder named anti-phishing-extension and place manifest.json, popup.html, popup.js, and content.js inside it.
+
+Open Google Chrome and go to chrome://extensions/.
+
+Turn on Developer mode in the top-right corner.
+
+Click Load unpacked.
+
+Select the anti-phishing-extension folder.
+
+Open an email in Gmail or Outlook, click the extension icon in the toolbar, and press Analizar correo abierto (or update the button label in popup.html to "Scan open email" if you want a full English interface).
+
+What the Extension Checks
+Urgency or pressure language: Flags phrases such as "cuenta suspendida", "verifica tu cuenta", "actividad inusual", or English equivalents.
+
+Suspicious links: Detects raw IP address URLs, link shorteners (bit.ly, tinyurl.com, etc.), unencrypted HTTP links, and mismatched anchor text versus destination hostname.
+
+Sensitive data requests: Highlights messages asking for passwords, PINs, credit cards, or financial details.
